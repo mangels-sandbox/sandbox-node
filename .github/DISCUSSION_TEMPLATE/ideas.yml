@@ -1,0 +1,26 @@
+title: "[Idea]: "
+labels: ["type:feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea! Upvote ideas you care about with 👍 on the first post.
+        **Security issues do not belong here**; see SECURITY.md.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the problem before the solution. Who is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Your use case
+      description: A concrete example of how you would use this.
