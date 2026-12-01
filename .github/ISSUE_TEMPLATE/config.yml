@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Report a security vulnerability
-    url: https://github.com/mangels-sandbox/sandbox-node/security/advisories/new
-    about: Please report security issues privately. Do NOT open a public issue.
   - name: Suggest an idea
     url: https://github.com/mangels-sandbox/sandbox-node/discussions/new?category=ideas
     about: New ideas start as Discussions so the community can shape and upvote them.
