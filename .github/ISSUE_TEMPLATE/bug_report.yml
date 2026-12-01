@@ -1,0 +1,58 @@
+name: Bug report
+description: Report something that is not working as expected.
+title: "[Bug]: "
+labels: ["type:bug", "status:needs-triage"]
+body:
+  - type: checkboxes
+    id: security-check
+    attributes:
+      label: Security check
+      description: |
+        If this bug could let someone access data they shouldn't, bypass authentication,
+        escalate privileges or run code, **do not file it here**. Use our
+        [private reporting process](https://github.com/mangels-sandbox/sandbox-node/security/advisories/new) instead.
+      options:
+        - label: I confirm this is not a security vulnerability.
+          required: true
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Existing issues
+      options:
+        - label: I have searched existing issues and this has not been reported.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: e.g. 2.4.1 or commit SHA
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime version, deployment type, etc.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste relevant output. Remove secrets, tokens and personal data first.
+      render: shell
