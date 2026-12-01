@@ -1,0 +1,7 @@
+# Default reviewers for everything
+*                 @mangels-sandbox/maintainers
+
+# Security-sensitive paths need a security team review
+/SECURITY.md      @mangels-sandbox/security
+/.github/         @mangels-sandbox/maintainers @mangels-sandbox/security
+/core/            @mangels-sandbox/security
