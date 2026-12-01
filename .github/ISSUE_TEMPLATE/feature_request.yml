@@ -1,0 +1,56 @@
+name: Feature (accepted idea)
+description: Track an accepted feature. New ideas should start in Discussions → Ideas.
+title: "[Feature]: "
+labels: ["type:feature", "status:needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Is this a brand-new idea?** Please start in [Discussions → Ideas](https://github.com/mangels-sandbox/sandbox-node/discussions/categories/ideas) first.
+        Use this form when an idea has been discussed, or you are a maintainer promoting one.
+
+        **Security-related?** Stop here and follow [SECURITY.md](https://github.com/mangels-sandbox/sandbox-node/blob/main/SECURITY.md).
+  - type: input
+    id: discussion
+    attributes:
+      label: Related discussion or RFCmangels
+      description: Link to the idea discussion or RFC this came from.
+      placeholder: https://github.com/mangels-sandbox/sandbox-node/discussions/123
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user problem does this solve? Who has it and how often?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behaviour you want. Mock-ups or examples welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How will we know this is done?
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Would you like to work on this?
+      options:
+        - "Yes, I'd like to build it"
+        - "I can help test or review"
+        - "No, just proposing"
+    validations:
+      required: true
